@@ -6,6 +6,11 @@ This software provides a volume-averaging-based computational tool for the cross
 
 By solving periodic unit-cell closure problems and assembling the resulting effective transport coefficients into macroscopic two-temperature heat transfer equations, the software enables core-scale temperature prediction without explicitly resolving the microscopic channel structures throughout the entire cold plate.
 
+## Software interface
+
+![Software interface](solver-interface.png)
+
+
 ## Main features
 
 - Customizable periodic channel geometries, material properties, and operating conditions.
